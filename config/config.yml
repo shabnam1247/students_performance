@@ -1,0 +1,22 @@
+
+data_ingestion:
+  kaggle_dataset: "spscientist/students-performance-in-exams"
+
+  download_dir: "artifacts/download"
+
+  zip_file: "students-performance-in-exams.zip"
+
+  extract_dir: "data/raw"
+
+  dataset_file: "StudentsPerformance.csv"
+
+data_preprocessing:
+  extract_data: "data/raw/StudentsPerformance.csv"
+  processed_data: "data/processed/processed_data.csv"
+  ohencoder_object: "artifacts/encoder/onehot.pkl"
+
+model_training:
+  train_data: "data/processed/processed_data.csv"
+  model_dir: "artifacts/model"
+  model_file: "model.pkl"
+  

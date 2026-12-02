@@ -1,0 +1,11 @@
+
+data_ingestion:
+  kaggle_dataset: "spscientist/students-performance-in-exams"
+
+  download_dir: "artifacts/download"
+
+  zip_file: "students-performance-in-exams.zip"
+
+  extract_dir: "data/raw"
+
+  dataset_file: "StudentsPerformance.csv"
